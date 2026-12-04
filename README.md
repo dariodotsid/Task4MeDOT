@@ -1,10 +1,7 @@
-License
-Copyright (c) 2026 DariodotSID.
+Task4MeDOT
+Task4MeDOT è una Progressive Web App (PWA) statica per gestire liste di attività, progettata per funzionare senza account e senza server applicativo.
 
-This project is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License.
-
-You are free to share and adapt this work for non-commercial purposes, provided appropriate attribution is given.
-
-Commercial use is not permitted without prior authorization from the copyright holder.
-
-License: https://creativecommons.org/licenses/by-nc/4.0/
+Autore originale: DariodotSID
+Repository: https://github.com/dariodotsid/Task4MeDOT
+Versione corrente: 1.10
+Licenza: CC BY-NC 4.0
