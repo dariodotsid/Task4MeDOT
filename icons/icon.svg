@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-<title id="title">Task4MeDOT</title><desc id="desc">Rounded indigo icon with a white task card, two checked tasks and a vivid coral plus.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6758F5"/><stop offset="1" stop-color="#3046C7"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="13" stdDeviation="15" flood-color="#182367" flood-opacity=".25"/></filter></defs>
-<rect width="512" height="512" rx="112" fill="url(#bg)"/>
-<circle cx="412" cy="101" r="95" fill="#FFFFFF" opacity=".065"/><circle cx="82" cy="448" r="117" fill="#FFFFFF" opacity=".045"/>
-<rect x="108" y="99" width="278" height="315" rx="35" fill="#FFFFFF" filter="url(#shadow)"/>
-<rect x="151" y="155" width="57" height="57" rx="16" fill="#E3F8F2"/><path d="m165 182 12 12 22-26" fill="none" stroke="#10A884" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="151" y="249" width="57" height="57" rx="16" fill="#E3F8F2"/><path d="m165 276 12 12 22-26" fill="none" stroke="#10A884" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M237 181h99M237 275h65" stroke="#5968A6" stroke-width="16" stroke-linecap="round"/>
-<circle cx="361" cy="361" r="70" fill="#FF6A65" stroke="#FFFFFF" stroke-width="12"/>
-<path d="M361 326v70M326 361h70" stroke="white" stroke-width="16" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="108" fill="#485bd4"/><rect x="108" y="96" width="286" height="316" rx="34" fill="#fff"/><path d="m151 187 23 23 45-50m-68 121 23 23 45-50" fill="none" stroke="#10a884" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 185h96M250 280h96" stroke="#485bd4" stroke-width="17" stroke-linecap="round"/><circle cx="365" cy="368" r="66" fill="#ff6a65" stroke="#fff" stroke-width="11"/><path d="M365 338v60m-30-30h60" stroke="#fff" stroke-width="15" stroke-linecap="round"/></svg>

@@ -1,80 +1,85 @@
-Task4MeDOT
 リスト
 タスク
 設定
 新しいリスト
 リスト名
-作成
-個人
-リストがありません
-リストを選択
+Personal
 タスクを追加
-何をしますか？
+タスク名
 すべて
 未完了
 完了
-タスクがありません
+No tasks
+名前変更
 削除
-リストとタスクを削除しますか？
-このタスクを削除しますか？
+Delete this list and all tasks?
+Delete this task?
 テーマ
 言語
 ライト
 ダーク
-パステル
-ビビッド
-TXT から言語を追加
-言語コード（例: pt）
-言語名
-翻訳 TXT ファイル
-読み込む
-lang/en.txt と同じ順番で1行につき1翻訳。空行は不可。
-保存
-Task4MeDOT へようこそ
-テーマと言語を選択してください。後で変更できます。
-リストに戻る
-タスク
-完了
-名前変更
-リスト名変更
-キャンセル
-バックアップを出力 (JSON)
-バックアップを読込 (JSON)
-データとバックアップ
-無効なファイル
-インポート完了
-同じ名前のリストがあります
-名前を入力
-辞書には空でない行がちょうど {count} 行必要です
-データをリセット
-すべてのリストとタスクを削除しますか？
-完了
-アプリをインストール
-オフラインで利用可能
-言語を追加しました
-タスクを編集
-タスク名
-リストを更新しました
-タスクを更新しました
-言語を読み込みました
-データはこのブラウザに保存されます。端末移行にはバックアップを出力してください。
-リストを削除しました
-タスクを削除しました
-バックアップを保存しました
-バックアップを復元しました
-ファイルを選択
-進捗
-上へ
-下へ
-英語を使用
-無効な言語コード
-リストを作成しました
-タスクを追加しました
+Pastel
+Vivid
 表示サイズ
-大画面
-標準画面
-小画面
-アプリのバージョン
+大
+標準
+小
+完了
+Back to lists
+Add language from TXT
+Language code
+Language name
+Translation TXT file
+Import
+One translation per line in the same order as en.txt.
+Data and backup
+Export backup (JSON)
+Import backup (JSON)
+Reset data
+Delete all lists and tasks?
 ライセンスを表示
-ソフトウェアライセンス
+Software license
+Version
 原作者
+No lists
+A list with this name already exists
+Enter a name
+Dictionary must contain exactly {count} non-empty lines
+Invalid file
+List already exists
+Imported
+Deleted
+Saved
+Data stays in this browser. Export backups regularly.
+Install app
+Filter
+Progress
+Open list
+Edit task
+Tasks
+Completed
+Choose your theme and language.
+Cancel
+Import successful
+Backup failed
+No list selected
+Choose file
+Offline
+First run
+Restore
+Confirm
+Search
+Task4MeDOT
+Add
+Name
+List updated
+Task updated
+Language added
+Reset
+Choose
+Warning
+Unknown
+Ready
+Open
+Close
+Complete

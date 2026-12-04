@@ -1,80 +1,85 @@
-Task4MeDOT
 Listen
 Aufgaben
 Einstellungen
 Neue Liste
 Listenname
-Erstellen
-Persönlich
-Keine Listen
-Liste auswählen
+Personal
 Aufgabe hinzufügen
-Was ist zu tun?
+Aufgabenname
 Alle
 Offen
 Erledigt
-Keine Aufgaben
+No tasks
+Umbenennen
 Löschen
-Liste und Aufgaben löschen?
-Aufgabe löschen?
+Delete this list and all tasks?
+Delete this task?
 Design
 Sprache
 Hell
 Dunkel
-Pastell
-Kräftig
-Sprache aus TXT hinzufügen
-Sprachcode (z. B. pt)
-Sprachname
-TXT-Datei
-Importieren
-Eine Übersetzung pro Zeile, in der Reihenfolge von lang/en.txt. Keine Leerzeilen.
-Speichern
-Willkommen bei Task4MeDOT
-Design und Sprache wählen. Später änderbar.
-Zurück zu Listen
-Aufgaben
-Erledigt
-Umbenennen
-Liste umbenennen
-Abbrechen
-Backup exportieren (JSON)
-Backup importieren (JSON)
-Daten und Backup
-Ungültige Datei
-Import abgeschlossen
-Listenname existiert bereits
-Namen eingeben
-Wörterbuch muss genau {count} nichtleere Zeilen enthalten
-Daten zurücksetzen
-Alle Listen und Aufgaben löschen?
-Fertig
-App installieren
-Offline bereit
-Sprache hinzugefügt
-Aufgabe bearbeiten
-Aufgabenname
-Liste aktualisiert
-Aufgabe aktualisiert
-Sprache importiert
-Daten bleiben in diesem Browser. Für Gerätewechsel Backup exportieren.
-Liste gelöscht
-Aufgabe gelöscht
-Backup heruntergeladen
-Backup wiederhergestellt
-Datei wählen
-Fortschritt
-Nach oben
-Nach unten
-Englisch verwenden
-Ungültiger Sprachcode
-Liste erstellt
-Aufgabe hinzugefügt
+Pastel
+Vivid
 Anzeigegröße
-Große Bildschirme
-Normale Bildschirme
-Kleine Bildschirme
-App-Version
+Groß
+Normal
+Klein
+Fertig
+Back to lists
+Add language from TXT
+Language code
+Language name
+Translation TXT file
+Import
+One translation per line in the same order as en.txt.
+Data and backup
+Export backup (JSON)
+Import backup (JSON)
+Reset data
+Delete all lists and tasks?
 Lizenz anzeigen
-Softwarelizenz
+Software license
+Version
 Ursprünglicher Autor
+No lists
+A list with this name already exists
+Enter a name
+Dictionary must contain exactly {count} non-empty lines
+Invalid file
+List already exists
+Imported
+Deleted
+Saved
+Data stays in this browser. Export backups regularly.
+Install app
+Filter
+Progress
+Open list
+Edit task
+Tasks
+Completed
+Choose your theme and language.
+Cancel
+Import successful
+Backup failed
+No list selected
+Choose file
+Offline
+First run
+Restore
+Confirm
+Search
+Task4MeDOT
+Add
+Name
+List updated
+Task updated
+Language added
+Reset
+Choose
+Warning
+Unknown
+Ready
+Open
+Close
+Complete
