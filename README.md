@@ -1,85 +1,99 @@
 # Task4MeDOT
 
-**Task4MeDOT** è una Progressive Web App (PWA) statica per gestire liste di attività, progettata per funzionare senza account e senza server applicativo.
+**Task4MeDOT** is a static, offline-first Progressive Web App (PWA) for managing to-do lists without accounts or an application backend.
 
-- **Autore originale:** [DariodotSID](https://github.com/dariodotsid)
-- **Repository ufficiale:** https://github.com/dariodotsid/Task4MeDOT
-- **Versione corrente:** **1.10**
-- **Licenza del progetto dalla versione 1.0:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+- **Original creator:** [DariodotSID](https://github.com/dariodotsid)
+- **Official repository:** https://github.com/dariodotsid/Task4MeDOT
+- **Current public baseline:** **1.10**
+- **Project license (designated from version 1.0):** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+- **First intended public release:** **1.10**. Earlier versions were internal development milestones.
 
-## Funzionalità
+## Features
 
-### Liste
-- Lista iniziale **Personal**.
-- Apertura di una lista cliccando direttamente sul nome.
-- Pulsante **+** per creare una lista tramite popup.
-- Pulsante **✎** per rinominare e **−** per eliminare, con conferma.
+### Lists
+- The initial list is named **Personal**.
+- Open a list by selecting its name.
+- Use **+** to create a list through a name prompt.
+- Use **✎** to rename or **−** to delete a list, with confirmation before deletion.
 
-### Attività
-- Pulsante **+** per aggiungere attività tramite popup.
-- Pulsante **✎** per modificarle e **−** per eliminarle, con conferma.
-- Casella di spunta per segnare le attività completate.
-- Filtri **Tutte / Da fare / Completate** e barra di avanzamento.
+### Tasks
+- Use **+** to create a task through a name prompt.
+- Use **✎** to edit or **−** to delete a task, with confirmation before deletion.
+- Mark tasks complete using the checkbox.
+- Filter tasks by **All**, **Active**, or **Completed** and view progress.
 
-### Impostazioni
-- **Quattro temi:** chiaro, scuro, pastello, vivido.
-- **Tre profili CSS:** schermi grandi, normali e piccoli.
-- **Sette lingue:** inglese (predefinita), italiano, francese, spagnolo, tedesco, cinese semplificato e giapponese.
-- Importazione di dizionari di traduzione TXT posizionali.
-- Esportazione/importazione dei dati in JSON e ripristino dei dati iniziali.
-- Visualizzazione della versione, attribuzione a **DariodotSID** e pulsante **Visualizza licenza**.
+### Settings
+- Four color themes: **Light, Dark, Pastel, Vivid**.
+- Three selectable CSS density profiles: **Large, Normal, Small**.
+- Seven built-in interface languages: **English (US, default)**, Italian, French, Spanish, German, Simplified Chinese, and Japanese.
+- Import additional positional UTF-8 TXT translation dictionaries.
+- Export and import JSON backups, or reset local application data.
+- View the application version, original creator attribution, and full license notice.
 
-Al **primo avvio** si apre la pagina Impostazioni; dai successivi avvii si accede alla selezione delle liste.
+The Settings screen opens automatically on first launch. On subsequent launches, the Lists screen opens.
 
-## Installazione
+## Installation and hosting
 
-1. Scaricare la release ed estrarre lo ZIP.
-2. Pubblicare **tutti** i file della cartella `Task4MeDOT` su un hosting HTTPS, per esempio GitHub Pages.
-3. Aprire l'indirizzo HTTPS dal browser.
-4. Quando supportato, scegliere **Installa app** o **Aggiungi alla schermata Home**.
+1. Download the release ZIP and extract it.
+2. Upload **all contents** of the `Task4MeDOT` folder to an HTTPS host, such as GitHub Pages.
+3. Open the HTTPS URL in a modern browser.
+4. If supported by the browser, select **Install app** or **Add to Home Screen**.
 
-Per una prova locale, dalla cartella dell'app eseguire `python -m http.server 8000` e aprire `http://localhost:8000`. Non aprire `index.html` tramite `file://`: i dizionari sono caricati via `fetch` e il service worker richiede HTTPS o localhost.
+For local testing, run `python -m http.server 8000` from the app folder and open `http://localhost:8000`. Do not open `index.html` with `file://`: dictionaries use `fetch`, and service workers require HTTPS or localhost.
 
-## Dati e offline
+## Data storage and offline operation
 
-Le liste e le attività sono salvate nel **localStorage del browser**. Non esiste sincronizzazione cloud. È consigliato esportare periodicamente un backup JSON, perché cancellare i dati del sito può eliminare le attività.
+Lists and tasks are stored in the browser's **localStorage**. There is no cloud synchronization or user account. Export JSON backups regularly: clearing site data may permanently remove locally stored tasks.
 
-Il service worker memorizza i file dell'app, compresi i dizionari e la licenza, per l'utilizzo offline dopo il primo caricamento completato online.
+The service worker caches application files, built-in dictionaries, and the license notice for offline access after a successful initial online load.
 
-## Dizionari di traduzione
+## Localization policy (English US baseline)
 
-- `lang/en.txt` è il riferimento posizionale inglese.
-- `lang/KEYS.txt` elenca gli identificatori con numero di riga.
-- Gli altri file `lang/*.txt` devono mantenere lo stesso ordine.
-- Per aggiungere una lingua da Impostazioni, preparare un TXT UTF-8 con **80 righe non vuote**, una per voce, nell'ordine di `en.txt`.
-- Le lingue importate sono salvate nel browser e incluse nei backup JSON.
+**English (US) is the authoritative language for the application, source code, comments, tests, and all project documentation.** All new interface strings must first be added to `lang/en.txt`.
 
-## Logo PWA
+- `lang/en.txt` is the positional reference dictionary.
+- `lang/it.txt` is **mandatory in every release** and must match `en.txt` one-to-one, with the same number of lines and exactly the same positions.
+- All other built-in dictionaries must follow the same positional structure.
+- `lang/KEYS.txt` maps line numbers to interface string identifiers.
+- Current baseline: **80 non-empty UTF-8 lines** in each built-in language file. The number may increase when interface strings are added in future releases.
+- Do not reorder existing entries, add blank lines, or omit Italian translations.
+- New custom language dictionaries can be imported in Settings and are stored locally and included in JSON backups.
 
-La release **1.10** include il logo Task4MeDOT nei file:
+Every release must validate English/Italian positional alignment, dictionary completeness, and compatibility with the other built-in languages.
+
+## Official PWA logo
+
+The official Task4MeDOT logo is included in:
+
 - `icons/icon.svg`
 - `icons/icon-192.png`
 - `icons/icon-512.png`
 
-Le icone sono collegate al manifest e incluse nella cache offline.
+The icons are referenced by the web manifest and included in the offline cache.
 
-## Licenza e attribuzione
+## License and attribution
 
-**Task4MeDOT adotta dalla versione 1.0 e per tutte le successive release pubblicate con questo avviso la licenza Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**, nei termini riportati nel file [`LICENSE`](LICENSE). Il documento [`LICENSE.md`](LICENSE.md) è una copia leggibile su GitHub dell'avviso di licenza; il testo legale ufficiale è disponibile su [Creative Commons](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
+Task4MeDOT designates **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** from version 1.0 onward for releases published under the project's permanent license notice. The notice is **not tied to an application version**.
 
-Le versioni derivate devono attribuire il progetto originale a **DariodotSID**, collegare il repository originale e indicare le modifiche apportate. L'uso commerciale non è autorizzato da CC BY-NC 4.0.
+- [`LICENSE`](LICENSE): unchanged license notice loaded by the in-app **View license** button.
+- [`LICENSE.md`](LICENSE.md): GitHub-readable copy of that notice.
+- [`ATTRIBUTION.md`](ATTRIBUTION.md): attribution instructions and example.
+- [Official CC BY-NC 4.0 legal code](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
-> **Nota:** Creative Commons sconsiglia l'impiego delle proprie licenze per il codice software. CC BY-NC 4.0 non è una licenza open source riconosciuta OSI. La **v1.10 è la prima release pubblica prevista**: le versioni precedenti citate nel changelog sono tappe di sviluppo non pubblicate. Se copie fossero state effettivamente distribuite con un’altra licenza, le autorizzazioni già concesse non potrebbero essere revocate retroattivamente.
+Adaptations must credit **DariodotSID**, link to the original repository, and identify changes. Commercial use is not authorized by this license.
 
-**Stato di pubblicazione:** la v1.10 è la prima versione destinata alla pubblicazione su GitHub. Le v1.0.0, v1.1.0, v1.2.0 e v1.3.0 sono milestone interne di sviluppo.
+> **Important:** Creative Commons does not recommend CC licenses for software code. CC BY-NC 4.0 is not an OSI-approved open-source software license. Any rights actually granted to recipients under another license cannot be revoked retroactively.
 
-## Cronologia delle versioni
+## Release history
 
-Vedere [`CHANGELOG.md`](CHANGELOG.md) per tutte le release e le modifiche introdotte.
+See [`CHANGELOG.md`](CHANGELOG.md) for the complete cumulative history. **Version 1.10 is the first intended public milestone**; versions 1.0.0 through 1.3.0 were internal development milestones.
 
-### Regole di manutenzione
+## Mandatory maintenance rules
 
-- **`LICENSE` e `LICENSE.md`:** testo della licenza congelato per le prossime release. Non modificarli automaticamente; eventuali cambi di licenza richiedono una decisione esplicita dell'autore.
-- **`README.md`:** aggiornare versione corrente, funzionalità, installazione e documentazione quando cambiano.
-- **`CHANGELOG.md`:** aggiungere una sezione per ogni nuova release e registrare tutte le modifiche, senza cancellare lo storico.
-- **Pacchetto ZIP:** includere sempre `LICENSE`, `LICENSE.md`, `README.md`, `CHANGELOG.md`, `ATTRIBUTION.md` e tutti i file necessari alla PWA.
+1. **Do not change `LICENSE` or `LICENSE.md`** in subsequent releases without explicit authorization from DariodotSID.
+2. **Update `README.md` and `CHANGELOG.md` in English (US)** for every release. Preserve the full changelog history.
+3. **Write source code, comments, tests, and other documentation in English (US)**.
+4. **Always ship `lang/en.txt` and `lang/it.txt`**, with matching positions and no missing translations; validate all seven built-in dictionaries.
+5. Preserve the last approved functional baseline unless a change is explicitly requested.
+6. Include the complete app, official logo, `LICENSE`, `LICENSE.md`, `ATTRIBUTION.md`, `README.md`, and `CHANGELOG.md` in every release ZIP.
+7. Run automated interface, functional, and regression checks. Report honestly which checks were executed and which require a real browser.
