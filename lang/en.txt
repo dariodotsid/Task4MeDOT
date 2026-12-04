@@ -1,0 +1,80 @@
+Task4MeDOT
+Lists
+Tasks
+Settings
+New list
+List name
+Create
+Personal
+No lists yet
+Select a list
+Add task
+What needs to be done?
+All
+Active
+Completed
+No tasks here
+Delete
+Delete this list and all its tasks?
+Delete this task?
+Theme
+Language
+Light
+Dark
+Pastel
+Vivid
+Add language from TXT
+Language code (e.g. pt)
+Language name
+Translation TXT file
+Import
+One translation per line, in exactly the same order as lang/en.txt. Blank lines are not allowed.
+Save
+Welcome to Task4MeDOT
+Choose your theme and language. These can be changed later.
+Back to lists
+Tasks
+Completed
+Rename
+Rename list
+Cancel
+Export backup (JSON)
+Import backup (JSON)
+Data and backup
+Invalid file
+Import completed
+A list with this name already exists
+Enter a name
+Dictionary must contain exactly {count} non-empty lines
+Reset all data
+Delete all lists and tasks and restore defaults?
+Done
+Install app
+Ready for offline use
+Language added
+Edit task
+Task name
+List updated
+Task updated
+Language imported
+Your data stays in this browser. Export a backup to move devices.
+List deleted
+Task deleted
+Backup downloaded
+Backup restored
+Choose file
+Progress
+Move up
+Move down
+Use English
+Invalid language code
+List created
+Task added
+Display size
+Large screens
+Normal screens
+Small screens
+App version
+View license
+Software license
+Original creator

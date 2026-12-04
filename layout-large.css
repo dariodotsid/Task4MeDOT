@@ -1,0 +1,2 @@
+/* Large displays, spacious content */
+body[data-layout="large"] .shell{max-width:1240px}body[data-layout="large"] main{padding:32px 0}body[data-layout="large"] .cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:20px}body[data-layout="large"] .card,body[data-layout="large"] .panel{padding:24px}body[data-layout="large"] .taskItems li{padding:17px 22px}body[data-layout="large"]{font-size:17px}

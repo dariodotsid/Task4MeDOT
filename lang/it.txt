@@ -1,0 +1,80 @@
+Task4MeDOT
+Liste
+Attività
+Impostazioni
+Nuova lista
+Nome lista
+Crea
+Personale
+Nessuna lista
+Seleziona una lista
+Aggiungi attività
+Cosa devi fare?
+Tutte
+Da fare
+Completate
+Nessuna attività
+Elimina
+Eliminare la lista e tutte le attività?
+Eliminare questa attività?
+Tema
+Lingua
+Chiaro
+Scuro
+Pastello
+Vivido
+Aggiungi lingua da TXT
+Codice lingua (es. pt)
+Nome lingua
+File TXT traduzioni
+Importa
+Una traduzione per riga, nello stesso ordine di lang/en.txt. Non sono ammesse righe vuote.
+Salva
+Benvenuto in Task4MeDOT
+Scegli tema e lingua. Potrai cambiarli in seguito.
+Torna alle liste
+Attività
+Completate
+Rinomina
+Rinomina lista
+Annulla
+Esporta backup (JSON)
+Importa backup (JSON)
+Dati e backup
+File non valido
+Importazione completata
+Esiste già una lista con questo nome
+Inserisci un nome
+Il dizionario deve avere esattamente {count} righe non vuote
+Azzera tutti i dati
+Eliminare tutte le liste e attività e ripristinare i valori iniziali?
+Fatto
+Installa app
+Pronta per uso offline
+Lingua aggiunta
+Modifica attività
+Nome attività
+Lista aggiornata
+Attività aggiornata
+Lingua importata
+I dati restano in questo browser. Esporta un backup per cambiare dispositivo.
+Lista eliminata
+Attività eliminata
+Backup scaricato
+Backup ripristinato
+Scegli file
+Avanzamento
+Sposta su
+Sposta giù
+Usa inglese
+Codice lingua non valido
+Lista creata
+Attività aggiunta
+Dimensione interfaccia
+Schermi grandi
+Schermi normali
+Schermi piccoli
+Versione app
+Visualizza licenza
+Licenza software
+Autore originale
